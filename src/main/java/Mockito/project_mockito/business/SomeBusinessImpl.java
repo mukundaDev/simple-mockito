@@ -4,6 +4,14 @@ public class SomeBusinessImpl {
 	
 	private DataService dataservice;
 	
+	public SomeBusinessImpl(DataService dataservice) {
+		super();
+		this.dataservice = dataservice;
+	}
+
+
+
+
 	public int findTheGreatestFromAllData() {
 		int[] data = dataservice.retrieveAllData();
 		
